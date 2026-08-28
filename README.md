@@ -1,8 +1,10 @@
+
+
 # Retinafy
 
 Retinafy is a simple Automator Quick Action that lets you create retina-ready image pairs with one click.
 
-![preview](https://user-images.githubusercontent.com/111456/126425737-581f2d59-a770-4dce-b71f-d17283f162c6.png)
+![preview](https://user-images.githubusercontent.com/111456/126425737-581f2d59-a770-4dce-b17283f162c6.png)
 
 ## What It Does
 
@@ -14,7 +16,7 @@ Retinafy is a simple Automator Quick Action that lets you create retina-ready im
 ## Installation
 
 1. Clone or download the source code.
-2. Double-click `Retinafy.workflow` to install.
+2. Double-click `Retinafy.workflow` in the repository to install.
 3. You're all set!
 
 ## Sidenote
